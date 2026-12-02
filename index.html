@@ -3,35 +3,117 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Karan & Bishnupriya</title>
+
+  <title>Karan & Bishnupriya ❤️</title>
+
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
-      background: #080018;
-      color: white;
+      min-height: 100vh;
       font-family: Arial, sans-serif;
+      color: white;
       text-align: center;
+      overflow-x: hidden;
+      background: linear-gradient(
+        135deg,
+        #12001f,
+        #4b003b,
+        #16002f,
+        #080018
+      );
+      background-size: 400% 400%;
+      animation: bgmove 12s ease infinite;
     }
+
+    @keyframes bgmove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
     .container {
-      padding: 40px 20px;
+      padding: 45px 18px;
     }
+
     h1 {
-      color: #ff4de3;
-      font-size: 36px;
+      color: #ffb7f4;
+      font-size: 38px;
+      text-shadow: 0 0 15px #ff00c8;
+      animation: glow 2s infinite alternate;
     }
-    p {
+
+    @keyframes glow {
+      from { text-shadow: 0 0 8px #ff00c8; }
+      to { text-shadow: 0 0 25px #ff69e5; }
+    }
+
+    .message {
       font-size: 20px;
-      color: #ddd;
+      color: #ffe4f7;
+      margin: 20px 0;
+    }
+
+    .photo {
+      width: 300px;
+      max-width: 90%;
+      border-radius: 20px;
+      border: 3px solid #ff9bea;
+      box-shadow: 0 0 25px #ff00c8;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    .heart {
+      font-size: 35px;
+      margin: 20px;
+      animation: beat 1s infinite;
+    }
+
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+    }
+
+    .footer {
+      margin-top: 35px;
+      color: #ffc5f3;
+      font-size: 14px;
     }
   </style>
 </head>
+
 <body>
   <div class="container">
+
     <h1>Karan & Bishnupriya ❤️</h1>
-    <p>Welcome to our beautiful website!</p>
-   <img src="Karan%20%26%20Bishnupriya%20Neon%20Emblem.png"
-     alt="Karan and Bishnupriya"
-     width="300"> 
+
+    <p class="message">
+      Welcome to our beautiful website!
+    </p>
+
+    <img
+      class="photo"
+      src="Karan%20%26%20Bishnupriya%20Neon%20Emblem.png"
+      alt="Karan and Bishnupriya">
+
+    <div class="heart">💖</div>
+
+    <p class="message">
+      Two hearts, one beautiful story.
+    </p>
+
+    <div class="footer">
+      Made with love ❤️
+    </div>
+
   </div>
 </body>
 </html>
